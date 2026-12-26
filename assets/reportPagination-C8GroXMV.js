@@ -1,0 +1,1 @@
+function o(t,i,a){const n=Number.isFinite(a)&&a>0?Math.max(1,Math.trunc(a)):50,c=Math.max(1,Math.ceil(t.length/n)),M=Number.isFinite(i)?Math.min(c,Math.max(1,Math.trunc(i))):1,h=Math.min(t.length,(M-1)*n),m=Math.min(t.length,h+n);return{page:M,pageSize:n,pageCount:c,startIndex:h,endIndex:m,rows:t.slice(h,m)}}export{o as p};
